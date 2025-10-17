@@ -1,0 +1,31 @@
+### Register User
+POST http://localhost:3000/api/users/register
+Content-Type: application/json
+
+{
+  "username": "testuser",
+  "email": "test@example.com",
+  "password": "password123"
+}
+
+### Login User
+POST http://localhost:3000/api/users/login
+Content-Type: application/json
+
+{
+  "email": "test@example.com",
+  "password": "password123"
+}
+
+### Create Post (Replace TOKEN with actual token from login)
+POST http://localhost:3000/api/posts
+Authorization: Bearer TOKEN
+Content-Type: application/json
+
+{
+  "title": "My First Post",
+  "content": "This is the content."
+}
+
+### Get All Posts
+GET http://localhost:3000/api/posts
